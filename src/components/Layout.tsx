@@ -1,5 +1,6 @@
 import { NavLink, Outlet } from 'react-router-dom';
 import { useAuthenticator } from '@aws-amplify/ui-react';
+import LegalLinks from './LegalLinks';
 
 export default function Layout() {
   const { user, signOut } = useAuthenticator((c) => [c.user]);
@@ -21,6 +22,7 @@ export default function Layout() {
       <main className="container">
         <Outlet />
       </main>
+      <LegalLinks />
     </>
   );
 }

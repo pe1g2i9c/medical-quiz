@@ -225,3 +225,11 @@ button.format-card.active { border-color: var(--accent); background: rgba(184,15
 .banner-success { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; }
 .banner-success p { margin: 4px 0; }
 .deck-page .start-area { margin-top: 20px; }
+
+.site-footer { text-align: center; color: var(--muted); font-size: .85rem; margin: 24px 0 16px; }
+.site-footer a { color: var(--muted); }
+.auth-footer { text-align: center; padding: 8px 16px 0; }
+.auth-footer .site-footer { margin: 8px 0; }
+.legal h2 { margin-top: .5rem; }
+.legal h3 { margin: 1.6rem 0 .4rem; font-size: 1.05rem; }
+.legal ul { padding-left: 1.4rem; }
