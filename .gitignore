@@ -1,0 +1,7 @@
+node_modules
+dist
+.agents
+.amplify
+amplify_outputs*
+samples
+tsconfig.tsbuildinfo
