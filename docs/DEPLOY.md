@@ -6,7 +6,7 @@ GitHub リポジトリ `pe1g2i9c/medical-quiz` の `main` ブランチを AWS Am
 
 - ビルド設定: リポジトリ直下の `amplify.yml`。バックエンドは `npx ampx pipeline-deploy --branch $AWS_BRANCH --app-id $AWS_APP_ID` でデプロイされ、そのときに `amplify_outputs.json` が生成されます。その後、フロントエンドが `npm run build` で `dist/` を作ります。
 - `amplify_outputs.json` は `.gitignore` 済みです。リポジトリには含めず、ビルドのたびに生成されます。
-- Node.js は 20(`.nvmrc`、`amplify.yml` の `nvm use 20`)。Amplify Gen2 には Node 18.19 以上または 20.6 以上が必要です。
+- Node.js は 22(`.nvmrc`、`amplify.yml` の `nvm install 22 && nvm use 22`)。依存パッケージの一部が Node 22.15 以上を要求するため、22 を使います。
 - ルーティングは HashRouter(`/#/quiz` など)です。ブラウザのリロードでもサーバーには `/` だけが送られるため、**SPA 用のリライトルールは不要**です。将来 BrowserRouter に変えた場合は、Amplify コンソールの「Rewrites and redirects」に次の設定が必要です。
   - 送信元: `</^[^.]+$|\.(?!(css|gif|ico|jpg|js|png|txt|svg|woff|woff2|ttf|map|json|webp)$)([^.]+$)/>`
   - ターゲット: `/index.html`

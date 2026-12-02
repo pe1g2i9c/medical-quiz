@@ -58,7 +58,7 @@ npm run build         # 本番ビルド(dist/)
 
 ## Deploy
 
-GitHub の `main` ブランチへの push で自動デプロイする構成(AWS Amplify Hosting、フルスタック CI/CD)です。ビルド設定は [amplify.yml](amplify.yml)、Node.js は 20(`.nvmrc`)を使います。AWS コンソールでの初回設定、ロールバック、既知の制限は [docs/DEPLOY.md](docs/DEPLOY.md) にまとめています。
+GitHub の `main` ブランチへの push で自動デプロイする構成(AWS Amplify Hosting、フルスタック CI/CD)です。ビルド設定は [amplify.yml](amplify.yml)、Node.js は 22(`.nvmrc`)を使います。AWS コンソールでの初回設定、ロールバック、既知の制限は [docs/DEPLOY.md](docs/DEPLOY.md) にまとめています。
 
 - ルーティングは HashRouter(`/#/…`)なので、SPA 用のリライトルールは不要です。
 - 利用規約・プライバシーポリシーは**雛形**です。公開前に運営者が内容を確認してください(法的助言ではありません)。
