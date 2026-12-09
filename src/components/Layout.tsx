@@ -7,7 +7,7 @@ export default function Layout() {
   return (
     <>
       <header className="app-header">
-        <h1>Medical Quiz</h1>
+        <h1>MedQuest</h1>
         <nav>
           <NavLink to="/" end>ホーム</NavLink>
           <NavLink to="/quiz">クイズ</NavLink>

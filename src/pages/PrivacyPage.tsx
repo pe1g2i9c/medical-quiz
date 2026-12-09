@@ -2,7 +2,7 @@ export default function PrivacyPage() {
   return (
     <>
       <h2>プライバシーポリシー</h2>
-      <p>Medical Quiz(以下「本サービス」)が取り扱う情報と、その使い方を説明します。</p>
+      <p>MedQuest(以下「本サービス」)が取り扱う情報と、その使い方を説明します。</p>
 
       <h3>1. 取得する情報</h3>
       <ul>

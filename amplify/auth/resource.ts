@@ -4,8 +4,8 @@ export const auth = defineAuth({
   loginWith: {
     email: {
       verificationEmailStyle: 'CODE',
-      verificationEmailSubject: '【Medical Quiz】確認コード',
-      verificationEmailBody: (createCode) => `Medical Quizの確認コードは ${createCode()} です。`,
+      verificationEmailSubject: '【MedQuest】確認コード',
+      verificationEmailBody: (createCode) => `MedQuestの確認コードは ${createCode()} です。`,
     },
   },
 });

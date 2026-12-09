@@ -6,7 +6,7 @@ export default function LegalLayout() {
   return (
     <>
       <header className="app-header">
-        <h1>Medical Quiz</h1>
+        <h1>MedQuest</h1>
         <nav>
           <Link to="/">アプリに戻る</Link>
         </nav>

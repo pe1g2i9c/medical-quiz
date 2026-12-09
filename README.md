@@ -1,4 +1,4 @@
-# Medical Quiz
+# MedQuest
 
 医学生向けの、解剖図などの画像を使ったクイズ Web アプリです。メールアドレスとパスワードでアカウントを作り、クイズ・画像・ピン・学習履歴はアカウントに保存されます(AWS Amplify Gen2: Cognito / AppSync + DynamoDB / S3)。友人やクラスメイトと、公開クイズでクイズを共有できます。
 
